@@ -1,0 +1,41 @@
+body{
+    margin:0;
+    color: #002D5F;
+    text-align: center;
+    font-family: "Orbitron", sans-serif;
+    font-weight: 500;
+
+}
+
+#hero{
+    background-image: url("giphy.webp");
+    background-size: cover;
+    padding: 10px 0 40px 0;
+
+}
+
+.title{
+    text-shadow: 3px 2px 4px white;
+
+}
+.btn{
+    padding :5px 13px;
+    background: white;
+    border: none;
+    font-family: "Orbitron", sans-serif;
+    font-weight: bold ;
+    color: #002D5F;
+}
+
+.underline{
+    /*text-decoration: underline;
+    text-underline-offset: 7px;
+    */
+    border-bottom: 4px solid white;
+
+}
+
+#main-logo{
+    width: 150px;
+}
+blue
